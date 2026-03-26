@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS256",
+      "kid": "brightspace-key-1",
+      "n": "sk4R7oa_hVuRZxtwieAqym6AzlpCGK7UZYzoWxg7OQRZWUq2oJd0GxWW6TpVXe3en9XHRAImTABeZYRicqHj7awCXq5hmvtPgmUAzfuajHogs0ZTx73lgjwlhlh2Yq1yE-HYtEFcT8R6ZmmIwYRsw_YSKLTrZ1pT6OYt6MBv8JX6mptht6OeY21iLsQH2gBv3HsRl9BHemvSljlymRvDbSX_gNvkPCS9JBLAOgf01OewnBlEwDnxbtHMKt9i8cCA4v8qkPQvrBbYU-x4ynOt2533yt2xlSIYonFkK3UpxwRE93Ch75eBer79aiTDrig5rE8z2dxoRzfAgU9CUbBs5Q",
+      "e": "AQAB"
+    }
+  ]
+}
